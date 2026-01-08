@@ -1,0 +1,104 @@
+{
+    "slider": [
+      {
+        "title": "Small Group Tours",
+        "subtitle": "Embrace smaller groups to uncover magnified moments that inspire and uplift.",
+        "button_title": "GET A SMALL GROUP QUOTE",
+        "slider_image": "small-group-banner-bg.webp",
+        "region_link": "search?keywordsLocations=2025-small-group-tours"
+      }
+    ],
+    "service": {
+      "title": "Why Book a Small Group Tour?",
+      "sec_image": "Small-Group-Tour.jpg",
+      "sec_image2": "aboutus-02.webp",
+      "back_image": "Small-Group-Tour.jpg",
+      "items": [
+        {
+          "title": "Local Insight & Flexibility",
+          "number": "01",
+          "description": "Led by local guides, our tours offer deep insights, hidden gems, and free time for personal exploration. Your guide is always there to help with suggestions.",
+          "icon_link": "01.svg"
+        },
+        {
+          "title": "Connect with Like-Minded Travelers",
+          "number": "02",
+          "description": "With groups of 14 to 24, you’ll share unique experiences and form lasting friendships, all without the overwhelm of large crowds.",
+          "icon_link": "02.svg"
+        },
+        {
+          "title": "Unique, Hassle-Free Experiences",
+          "number": "03",
+          "description": "Discover off-the-beaten-path destinations with a structured itinerary that ensures unforgettable adventures.",
+          "icon_link": "03.svg"
+        },
+        {
+          "title": "Safety & Support",
+          "number": "04",
+          "description": "Travel with peace of mind—guides handle any issues, navigate language barriers, and ensure your safety, whether at a local market or on a hike.",
+          "icon_link": "04.svg"
+        },
+        {
+          "title": "Affordable, Easy Travel",
+          "number": "05",
+          "description": "Small-group tours offer the benefits of private tours at a fraction of the price. Enjoy expert guidance, pre-arranged logistics, and lower costs thanks to group rates.",
+          "icon_link": "05.svg"
+        }
+      ]
+    },
+    "about_us": {
+      "title": "Discover Canada and Australia Like Never Before",
+      "description": "Step off the beaten path and explore Canada’s and Australia’s breathtaking landscapes, vibrant cities, and rich heritage with our exclusive small-group tours. From the rugged coastlines of the Atlantic to the towering peaks of the Rockies or a unique snorkel experience in the Coral Barrier Reef, we take care of the details—comfortable stays, seamless transportation, and expert local guides—so you can focus on making unforgettable memories.",
+      "description2": "Whether you're a seasoned traveller or visiting Canada or Australia for the first time, our small group tours offer the perfect mix of adventure, comfort, and immersive experiences. So why wait? Your next incredible journey is just a click away.",
+      "back_image": "tour-img.jpg",
+      "url":"search?keywordsLocations=2025-small-group-tours"
+    },
+    "feedback": {
+      "title": "Real Experience",
+      "subtitle": "Real Feedback",
+      "description": "Authentic travel stories from our guests, sharing their unforgettable journeys with us.",
+      "sec_image": "google-review.webp",
+      "sec_image2": "feefo.webp",
+      "back_image": "slider.webp"
+    },
+    "newsletter": {
+      "title": "Don’t Miss a Thing",
+      "subtitle": "Join our community and receive the best travel inspiration and offers.",
+      "back_image": "newsletter-bg.webp"
+    },
+    "feature_trips": {
+      "title": "Our Top Small Group Adventures",
+      "subtitle": "Popular Trips",
+      "url":"search?keywordsLocations=2025-small-group-tours",
+      "back_image": ""
+    },
+    "popular_trips": {
+      "title": "Featured Independent Tours",
+      "subtitle": "Fully customizable experiences to better fit your needs. Every itinerary is created based on your comfort level, accommodation choices, and personal interests.",
+      "back_image": "featured-bg.webp"
+    },
+    "travel_specialist": {
+      "title": "Meet Our Destination Experts",
+      "subtitle": "We are passionate and experienced travelers committed to ensuring your journey's success from the moment you reach out until long after you return home.",
+      "back_image": "light-blue-bg.webp"
+    },
+    "blog": {
+      "title": "Travel Inspiration",
+      "subtitle": "Explore our vision of travel and the adventures it can bring!",
+      "back_image": "receive.webp"
+    },
+    "partners": {
+      "title": "Our Partners",
+      "subtitle": "Collaborating with trusted travel brands to bring you the best experiences worldwide.",
+      "back_image": ""
+    },
+    "contact_us": {
+        "title": "Ready? Or Have More Question?",
+        "subtitle": "Over 25 years offering custom trips and small group tours.",
+        "buttitle": "Inquire About This Trip",
+        "call_top_text": "or call us toll free",
+        "call_number": "1-866-347-6881",
+        "call_link": "tel:18663476881",
+        "back_image": "contact-bg.webp"
+    }
+  }

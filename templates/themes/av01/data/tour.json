@@ -1,0 +1,50 @@
+{
+    "overview": {
+      "title": "Tour Overview",
+      "title2": "Top Highlights",
+      "description": "",
+      "title3": "An unforgettable journey awaits you",
+      "description2": "Embark on a travel experience that will stay with you forever. We offer a blend of culture, adventure, and tranquility, ensuring every moment is filled with wonder. Whether you’re seeking thrill or relaxation, we create journeys that are truly unforgettable.",
+      "title4": "Customizable Itinerary",
+      "description3": "THE JOURNEY BEGINS",
+      "description4": "Applicable taxes vary depending on travel destination and are not included. Please ask your sales agent what extra taxes will be payable for your tour.",
+      "title5": "OUR KEY TO EARNING TRUST IS",
+      "subtitle": "Transparency",
+      "subtitle2": "What’s Included",
+      "subtitle3": "What’s Not Included",
+      "description5": "Get Full Itinerary with all includes and exclusions",
+
+
+      "back_image": "skyline-silhouette-1.webp",
+      "back_image2": "choose-vacation-image.webp",
+      "back_image3": "about.png",
+      "back_image4": "transparency-bkgimg.jpg"
+
+    },
+    "feature_trips": {
+      "title": "Expert Guidance at Your Fingertips",
+      "subtitle": "Get in touch with one of our local travel experts.",
+      "description": "Contact us to discover:",
+      "back_image": "tourDetail-contact-bg.webp",
+      "points": [
+        {
+          "description": "The ideal seasons to explore your next destination landscapes, perfectly aligned with your travel plans."
+        },
+        {
+          "description": "Tips on the most convenient routes and layovers for a hassle-free trip to your next destination."
+        },
+        {
+          "description": "Handpicked activity suggestions to ensure your next trip adventure is unforgettable."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions (FAQs)",
+      "subtitle": "About Traveling to Australia",
+      "side_icon": "message-icon.svg",
+      "side_title": "Do you have more questions?",
+      "side_description": "If you still have questions or need more information, feel free to ask! Simply fill out the form below, and our team will get back to you with the answers you need",
+      "button_title": "Ask A Question",
+      "call_up_title": "YOU CAN CALL US AT"
+    }
+  }

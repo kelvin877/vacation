@@ -1,0 +1,111 @@
+{
+    "slider": [
+      {
+        "title": "Canada & Alaska",
+        "subtitle": "Discover Canada’s diverse offerings, where expansive landscapes and welcoming locals await from coast to coast. Experience a magic country like never before—just bring an open mind.",
+        "button_title": "Explore More",
+        "slider_image": "hero-banner.webp",
+        "region_link": "/region/canada-and-alaska"
+      },
+      {
+        "title": "Australia",
+        "subtitle": "Australia is a fantastic holiday destination with diverse and unique landscapes. There’s something for everyone to enjoy.",
+        "button_title": "Explore More",
+        "slider_image": "TA_Cape-Hillsborough_s3.webp",
+        "region_link": "/region/australia"
+      },
+      {
+        "title": "New Zealand",
+        "subtitle": "Discover everything from untamed wilderness to vibrant culture throughout this remarkable country. There's so much more to explore in Aotearoa, New Zealand.",
+        "button_title": "Explore More",
+        "slider_image": "new-zealand-bg.webp",
+        "region_link": "/region/new-zealand"
+      },
+      {
+        "title": "South Pacific",
+        "subtitle": "Caught in the allure of Fiji, Tahiti, Vanuatu, Samoa, New Caledonia, or the Cook Islands? Embark on a deep dive to unveil the South Pacific paradise that resonates with your spirit.",
+        "button_title": "Explore More",
+        "slider_image": "south-pacific-bg.webp",
+        "region_link": "/region/south-pacific-islands"
+      }
+    ],
+    "about_us": {
+      "title": "ABOUT US",
+      "subtitle": "Canada, Alaska & Down Under Tour Specialist",
+      "description": "Since 1993, Anderson Vacations has been crafting unforgettable travel experiences across Canada, the US, Australia, New Zealand, and the South Pacific Islands. Whether you’re seeking independent adventures, small group getaways, or custom-designed tours, we offer an extensive range of sample itineraries and the flexibility to tailor them to your preferences—or create a unique package just for you. As destination experts, we design personalized itineraries beyond typical tourist spots. We take you to hidden gems and provide authentic local experiences, including enriching opportunities to engage with and learn from Indigenous cultures. Let us help you discover the world in a way that’s uniquely yours!",
+      "icon_image": "about.webp",
+      "back_image": "aboutus.webp"
+    },
+    "service": {
+      "title": "What you will receive",
+      "sec_image": "imgages1.webp",
+      "sec_image2": "aboutus-02.webp",
+      "back_image": "receive.webp",
+      "items": [
+        {
+          "title": "Tailored Adventures",
+          "description": "Enjoy the flexibility to design your own itinerary and make spontaneous changes as you go.",
+          "icon_link": "receive-icon-.svg"
+        },
+        {
+          "title": "Expert Planning",
+          "description": "With their deep local expertise, our Destination Experts personalize every experience to fit your preferences, ensuring you make the most of your time.",
+          "icon_link": "zr-receive-icon2.svg"
+        },
+        {
+          "title": "Unmatched Support",
+          "description": "Our renowned Client Experience team is available 24/7 to ensure every aspect of your trip goes smoothly and exceeds expectations.",
+          "icon_link": "zr-receive-icon3.svg"
+        },
+        {
+          "title": "We love your travel style",
+          "description": "Whether you prefer exploring in a group or independently, immersing yourself in local culture, or discovering a world-class city, we have the perfect travel style to match your interests.",
+          "icon_link": "zr-receive-icon5.svg"
+        }
+      ]
+    },
+    "feedback": {
+      "title": "Real Experience",
+      "subtitle": "Real Feedback",
+      "description": "Authentic travel stories from our guests, sharing their unforgettable journeys with us.",
+      "sec_image": "google-review.webp",
+      "sec_image2": "feefo.webp",
+      "back_image": "slider.webp"
+    },
+    "featured_map": {
+      "title": "Perfect adventure with",
+      "subtitle": "Discover the Perfect Adventure with Our Feature Tours",
+      "back_image": "receive.webp"
+    },
+    "newsletter": {
+      "title": "Don’t Miss a Thing",
+      "subtitle": "Join our community and receive the best travel inspiration and offers.",
+      "back_image": "newsletter-bg.webp"
+    },
+    "feature_trips": {
+      "title": "Our Best-Selling Small Group Tours",
+      "subtitle": "Canada & Beyond",
+      "url":"2025-small-group-tours",
+      "back_image": ""
+    },
+    "popular_trips": {
+      "title": "Featured Independent Tours",
+      "subtitle": "Fully customizable experiences to better fit your needs. Every itinerary is created based on your comfort level, accommodation choices, and personal interests.",
+      "back_image": "featured-bg.webp"
+    },
+    "travel_specialist": {
+      "title": "Meet Our Destination Experts",
+      "subtitle": "We are passionate and experienced travelers committed to ensuring your journey's success from the moment you reach out until long after you return home.",
+      "back_image": "light-blue-bg.webp"
+    },
+    "blog": {
+      "title": "Travel Inspiration",
+      "subtitle": "Explore our vision of travel and the adventures it can bring!",
+      "back_image": "dots-map-bg.webp"
+    },
+    "partners": {
+      "title": "Our Partners",
+      "subtitle": "Collaborating with trusted travel brands to bring you the best experiences worldwide.",
+      "back_image": ""
+    }
+  }

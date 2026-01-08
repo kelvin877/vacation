@@ -1,0 +1,359 @@
+{
+  "feature_trips": {
+    "title": "Explore more",
+    "subtitle": "Canada & Beyond",
+    "back_image": ""
+  },
+  "travel_specialist": {
+    "title": "Meet Our Destination Experts",
+    "subtitle": "We are passionate and experienced travelers committed to ensuring your journey's success from the moment you reach out until long after you return home.",
+    "back_image": "light-blue-bg.webp"
+  },
+  "newsletter": {
+    "title": "Don’t Miss a Thing",
+    "subtitle": "Join our community and receive the best travel inspiration and offers.",
+    "back_image": "newsletter-bg.webp"
+  },
+  "blog": {
+    "title": "Travel Inspiration",
+    "subtitle": "Explore our vision of travel and the adventures it can bring!",
+    "back_image": "dots-map-bg.webp"
+  },
+  "partners": {
+    "title": "Our Partners",
+    "subtitle": "Collaborating with trusted travel brands to bring you the best experiences worldwide.",
+    "back_image": ""
+  },
+  "waytotravelsec": {
+    "Wildlife": {
+      "keyword-url": "wildlife-australia",
+      "title": "Wildlife Tours",
+      "description": "Australia is home to some of the most unique wildlife on the planet, and we've tailored experiences that gets you up close with these incredible creatures.",
+      "back_image": "wildlife-banner.webp",
+      "title2": "Wildlife In Australia",
+      "subtitle2": "Where to see",
+      "back_image2": "wildlifepage-icon.svg",
+      "title3": "Our Wildlife Trips In Australia",
+      "subtitle3": "Explore more",
+      "gotosec": [
+        {
+          "title": "Where To See Wildlife",
+          "description": "Kangaroos, koalas, marine life, exotic birds all in natural settings.",
+          "linkid": "goseewaylife"
+        },
+        {
+          "title": "Browse Wildlife Trips",
+          "description": "Explore Australia's unique wildlife on tailored, immersive nature trips.",
+          "linkid": "goseewaylifetrip"
+        }
+      ],
+      "places": [
+        {
+          "title": "Kangaroo Island",
+          "description": "Often called Australia's Galapagos, here you'll walk among sea lions, spot kangaroos, wallabies, and maybe even the elusive echidna. Our guided tours ensure you see these animals in their natural habitat, not in zoos.",
+          "back_image": "wildlife-slider-1.webp"
+        },
+        {
+          "title": "The Great Barrier Reef",
+          "description": "While primarily known for its marine life, this isn't just about coral. You'll have the chance to swim with sea turtles, meet friendly dolphins, and if you're lucky, see the gentle giants of the sea, the whale sharks, in certain seasons.",
+          "back_image": "wildlife-slider-2.webp"
+        },
+        {
+          "title": "Daintree Rainforest",
+          "description": "Venture into one of the oldest rainforests in the world. Here, you might catch sight of the cassowary, a large flightless bird, or the tree-kangaroo, which you won't find anywhere outside of this region.",
+          "back_image": "wildlife-slider-3.webp"
+        },
+        {
+          "title": "Tasmania's Wilderness",
+          "description": "For a cooler climate adventure, Tasmania offers encounters with the Tasmanian devil, wombats, and if you're exploring at night, you might see the little penguins come ashore.",
+          "back_image": "tasmania-wild.webp"
+        }
+      ]
+    },
+    "Wine": {
+      "keyword-url": "culinary-australia",
+      "title": "Food & Wine Tours",
+      "description": "Australia is renowned for its wine, and we'll take you straight to the heart of its best regions.",
+      "back_image": "food-wine-banner.webp",
+      "title2": "Vineyards & Culinary Delights In Australia",
+      "subtitle2": "Where to find",
+      "back_image2": "wine-bottle.svg",
+      "title3": "Our Food & Wine Trips In Australia",
+      "subtitle3": "Explore more",
+      "gotosec": [
+        {
+          "title": "Where You’ll Find These Tours",
+          "description": "Discover Australia's top food and wine tours in renowned regions.",
+          "linkid": "goseewaylife"
+        },
+        {
+          "title": "Browse Food & Wine Trips",
+          "description": "Savor Australia's culinary delights on premier food and wine tours.",
+          "linkid": "goseewaylifetrip"
+        }
+      ],
+      "places": [
+        {
+          "title": "Barossa Valley",
+          "description": "Dive into some of the oldest Shiraz vineyards in the world. Here, you'll taste robust reds and enjoy gourmet meals that pair perfectly with local wines.",
+          "back_image": "food-wine-slider-1.webp"
+        },
+        {
+          "title": "Margaret River",
+          "description": "Not just for surfers, this region offers exquisite Cabernet Sauvignon and Chardonnay. Our tours include private tastings at boutique wineries, often with the winemakers themselves.",
+          "back_image": "food-wine-slider-2.webp"
+        },
+        {
+          "title": "Hunter Valley",
+          "description": "Close to Sydney, it's perfect for Semillon and also offers a chance to explore newer, innovative wine styles. We'll arrange for you to blend your own wine or enjoy a hot air balloon ride at dawn followed by a champagne breakfast.",
+          "back_image": "food-wine-slider-3.webp"
+        },
+        {
+          "title": "Melbourne's Food Scene",
+          "description": "Known as Australia's culinary capital, we'll guide you through hidden laneways for coffee, street food, and to dine in some of the world's top restaurants.",
+          "back_image": "food-wine-slider-4.webp"
+        },
+        {
+          "title": "Tasmanian Produce",
+          "description": "Experience the purity of Tasmanian air and water through its seafood, cheeses, and cool-climate wines. We can set up a sea-to-table experience where you catch and then cook your own meal.",
+          "back_image": "tasmanian-wine.webp"
+        },
+        {
+          "title": "Adelaide's Central Market",
+          "description": "A tour here isn't just shopping; it's an interactive experience where you'll taste everything from indigenous bush foods to the finest artisan chocolates.",
+          "back_image": "adelaidesm.webp"
+        }
+      ]
+    },
+    "Cultural": {
+      "keyword-url": "cultural-australia",
+      "title": "Cultural Tours",
+      "description": "Australia's rich variety of cultural treasures and heritage, from ever-changing street art and world-class museums to iconic opera performances, invites you to be inspired and transformed.",
+      "back_image": "cultural-banner.webp",
+      "title2": "Experiences in Australia",
+      "subtitle2": "Top Cultural",
+      "back_image2": "culturalpage-icon.svg",
+      "title3": "Our Cultural Trips In Australia",
+      "subtitle3": "Explore more",
+      "gotosec": [
+        {
+          "title": "Unique Cultural Experiences",
+          "description": "Immerse yourself in the unparalleled blend of Australia's Indigenous heritage and modern cultural wonders, a combination found nowhere else in the world.",
+          "linkid": "goseewaylife"
+        }
+      ],
+      "places": [
+        {
+          "title": "Discover an Aboriginal experience",
+          "description": "Australia's First Nations culture is not just ancient, it's a vibrant tapestry of traditions, stories, and practices. An Aboriginal tour is a unique opportunity to connect deeply with this rich heritage, guided by Indigenous wisdom. Discover your perfect Aboriginal experience and embark on a journey that will leave you deeply inspired.",
+          "back_image": "aboriginal-experience.webp"
+        },
+        {
+          "title": "City Cultural Experience",
+          "description": "Australia offers a diverse array of cultural treasures that inspire and captivate. From avant-garde galleries to national monuments and heritage theaters, every corner is filled with creative brilliance. Immerse yourself in Australia’s vibrant arts and culture scene through these varied and unforgettable experiences.",
+          "back_image": "city-cultural.webp"
+        },
+        {
+          "title": "Explore a contemporary art exhibition",
+          "description": "You’ll discover a vibrant world of creativity at Australia’s modern galleries. Major international exhibitions, Australian masterpieces, thought-provoking works, and the rich heritage of First Nations art all converge here. Explore these essential modern art galleries in Australia and be inspired.",
+          "back_image": "contemporary-art -exhibition.webp"
+        },
+        {
+          "title": "First Nations Tours",
+          "description": "Walking alongside a guide is one of the most enriching ways to connect with Australia's breathtaking natural landscapes and diverse wildlife. An Indigenous guide imparts their wisdom and stories, inviting you to journey through extraordinary landscapes.",
+          "back_image": "first-nations-tours.webp"
+        },
+        {
+          "title": "Explore Australia’s best street art and be inspired",
+          "description": "Uncover the vibrant world of street art, where creativity bursts forth from hidden laneways, bold façades, and even grain silos. Australia’s street art serves as a canvas for local talent, reflecting the spirit of each community. Experience the beauty of this artistic expression in city centres and regional towns.",
+          "back_image": "best-street-art.webp"
+        },
+        {
+          "title": "Enjoy a vibrant nightlife",
+          "description": "From rooftop bars to evening opera performances, the fun continues as the sun sets. Discover hidden bars, enjoy films under the stars, and experience the magic of light festivals at Australia’s finest nightlife venues.",
+          "back_image": "night-life.webp"
+        },
+        {
+          "title": "Look for fashionable areas",
+          "description": "There’s always something new to discover in Australia’s vibrant neighborhoods. Vintage fashion, creative spaces, popular restaurants, and underground bars come together to create the unique lifestyle of the locals. Embrace the opportunity to wander through Australia’s trendiest districts.",
+          "back_image": "fashionable-areas.webp"
+        },
+        {
+          "title": "Enjoy a captivating experience",
+          "description": "Cultural Attractions of Australia is a celebration of the finest cultural experiences the country has to offer. These unforgettable moments range from exclusive tours to intimate dinners embraced by priceless works of art.",
+          "back_image": "captivating-experience.webp"
+        }
+      ]
+    },
+    "Soft-Adventure": {
+      "keyword-url": "softadventure-australia",
+      "title": "Soft Adventure Tours",
+      "description": "Tailored for a traveler looking for excitement without the extreme.",
+      "back_image": "soft-adventure-banner.webp",
+      "title2": "Soft Adventure Trips In Australia",
+      "subtitle2": "Where to have",
+      "back_image2": "softadv-icon.svg",
+      "title3": "Our Soft Adventure Trips In Australia",
+      "subtitle3": "Explore more",
+      "gotosec": [
+        {
+          "title": "Where You’ll Find These Tours",
+          "description": "Discover Australia's soft adventure tours in scenic, serene landscapes.",
+          "linkid": "goseewaylife"
+        },
+        {
+          "title": "Browse Soft Adventure Trips",
+          "description": "Discover gentle adventures, from beaches to bushland, effortlessly.",
+          "linkid": "goseewaylifetrip"
+        }
+      ],
+      "places": [
+        {
+          "title": "Great Barrier Reef Adventures",
+          "description": "If you prefer to stay dry, witness the coral and marine life through a glass-bottom boat. Or explore the vibrant underwater world with guided snorkeling tours.",
+          "back_image": "wildlife-slider-2.webp"
+        },
+        {
+          "title": "Outback Exploration",
+          "description": "Visit places like Uluru (Ayers Rock) or the Kimberley, where you'll learn about ancient landscapes and indigenous culture, with nights spent in comfortable wilderness lodges.",
+          "back_image": "soft-adventure-slider-2.webp"
+        },
+        {
+          "title": "Coastal Walks and Wildlife",
+          "description": "Hike parts of this iconic trail with breathtaking views of the Southern Ocean. Kangaroo Island: Not just for wildlife watching, but also for gentle hikes where you can see sea lions, koalas, and kangaroos in the wild.",
+          "back_image": "soft-adventure-slider-3.webp"
+        },
+        {
+          "title": "Kayaking and Canoeing",
+          "description": "Kayak in one of the world's most beautiful harbors. See the Opera House and Harbour Bridge from water level. Paddle through the serene waters of Tasmania's rivers, where the adventure is as much about the scenery as it is about the gentle exercise.",
+          "back_image": "kayaking.webp"
+        },
+        {
+          "title": "Whale Watching",
+          "description": "From June to November, take a cruise to see migrating whales. It's thrilling yet requires no physical exertion other than holding binoculars.",
+          "back_image": "whale-wathcing.webp"
+        }
+      ]
+    },
+    "Rail": {
+      "keyword-url": "rail-australia",
+      "title": "Train Tours",
+      "description": "Ah, the romance of rail travel! Get an unforgettable train journey through Australia.",
+      "back_image": "train-travel-banner.webp",
+      "title2": "Train in Australia",
+      "subtitle2": "Where you can go by",
+      "back_image2": "trainpage-icon.svg",
+      "title3": "Our Train Trips In Australia",
+      "subtitle3": "Explore more",
+      "gotosec": [
+        {
+          "title": "Where You Can Go By Train",
+          "description": "Explore Australia by rail: scenic, luxury, and outback train journeys.",
+          "linkid": "goseewaylife"
+        },
+        {
+          "title": "Browse Train Trips",
+          "description": "Discover Australia's landscapes on iconic rail journeys.",
+          "linkid": "goseewaylifetrip"
+        }
+      ],
+      "places": [
+        {
+          "title": "The Ghan Expedition",
+          "description": "Travel from Darwin in the north to Adelaide in the south, or vice versa, through the heart of Australia. This isn't just a train ride; it's a three-night, four-day epic journey across the continent.",
+          "back_image": "train-travel-slider-1.webp"
+        },
+        {
+          "title": "Indian Pacific",
+          "description": "Coast to Coast: This journey spans the entire width of Australia, from Sydney on the Pacific Ocean to Perth on the Indian Ocean, or the reverse.",
+          "back_image": "train-travel-slider-2.webp"
+        },
+        {
+          "title": "The Great Southern",
+          "description": "Adelaide to Brisbane: A newer addition, this route explores the southeastern part of Australia over 2-3 nights, depending on the direction.",
+          "back_image": "train-travel-slider-3.webp"
+        },
+        {
+          "title": "The Overland",
+          "description": "Melbourne to Adelaide: A more accessible day journey for those with less time, offering comfort and scenic views of the Australian countryside without the need for an overnight stay.",
+          "back_image": "train-travel-slider-4.webp"
+        }
+      ]
+    },
+    "Self-Drive": {
+      "keyword-url": "selfdrives-australia",
+      "title": "Road Trips and Self-drive Tours",
+      "description": "Are you dreaming of the open road and exploring a stunning destination at your own pace? Australia awaits with its breathtaking outback adventures, stunning coastal routes, and vibrant green landscapes. Choose your type of road trip, select your destination, and determine the perfect duration. Your unforgettable journey begins here!",
+      "back_image": "road-trip-banner.jpg",
+      "title2": "Iconic Road Trips Around Australia",
+      "subtitle2": "Where To Go",
+      "back_image2": "road-trip-stroke.svg",
+      "title3": "Our Top Self-drive trips in Australia",
+      "subtitle3": "Explore more",
+      "gotosec": [
+        {
+          "title": "Why a self-drive?",
+          "description": "There’s no adventure quite like an inspiring journey through the Australian outback.",
+          "linkid": "goseewaylife"
+        },
+        {
+          "title": "Browse Self-drive Trips",
+          "description": "Embrace the adventure of the open road with these unforgettable road trips.",
+          "linkid": "goseewaylifetrip"
+        }
+      ],
+      "places": [
+        {
+          "title": "The Great Ocean Road",
+          "description": "The Great Ocean Road is a stunning drive in Australia, offering breathtaking views of the rugged coastline. Enjoy the scenic landscapes along this famous route, then venture inland to see lush forests and serene waterfalls. The iconic 12 Apostles, impressive limestone rock formations are a must-see, especially at sunset when they glow in brilliant shades of red.",
+          "back_image": "self-drive-slider-1.webp"
+        },
+        {
+          "title": "The Great Barrier Reef Route",
+          "description": "Not all great drives are long drives, even in a place as big as Australia. From the tropical city of Cairns to the wilds of Cape Tribulation, the Great Barrier Reef Drive offers more than its fair share of wonders. Where else can you stand on the border of two World Heritage Listed sites? Or spot the vibrant colours of both cassowary birds and coral? Amid your travels between the reef and the Daintree Rainforest, you can chill beneath palms, search for tree kangaroos and snorkel over the kaleidoscope of colours and creatures on the reef.",
+          "back_image": "self-drive-slider-2.webp"
+        },
+        {
+          "title": "The Gran Pacific Drive",
+          "description": "The Grand Pacific Drive is one of Australia’s most stunning coastal journeys, starting just south of Sydney. The route hugs the coastline and features the Sea Cliff Bridge, which seems to float above the waves. Highlights include the blowhole in Kiama and the powdery sands of Hyams Beach. Continue the adventure by traveling to Melbourne on the Sydney to Melbourne Coastal Drive.",
+          "back_image": "self-drive-slider-3.webp"
+        },
+        {
+          "title": "The Red Centre Way",
+          "description": "The central Australian outback is a region of change, featuring ochre landscapes, vibrant cultures, and starry skies. The Red Centre Way, starting and ending in Alice Springs, offers encounters with iconic landmarks like Uluru, Kata Tjuta, and Watarrka National Park, as well as the stunning gorges and swimming holes of Tjoritja (the West MacDonnell Ranges).",
+          "back_image": "self-drive-slider-4.webp"
+        },
+        {
+          "title": "The Explorers Route",
+          "description": "The Explorers Way runs from Adelaide to Darwin, featuring ancient gorges, weathered peaks, and red rock canyons. In South Australia, explore the 600-million-year-old Flinders Ranges and the underground city of Coober Pedy. Crossing into the Northern Territory, you'll see the stunning Uluru and Kata Tjuta as the landscape turns red beneath your tires.",
+          "back_image": "self-drive-slider-5.webp"
+        },
+        {
+          "title": "The legendary Pacific Coast",
+          "description": "Experience the breathtaking Legendary Pacific Coast between Sydney and Brisbane, including the Hunter Valley wineries, Port Stephens' pristine beaches, the vibrant vibe of Byron Bay, and the glitz of the Gold Coast. This scenic drive invites you to enjoy Australia’s coastal charm, with a fun stop at the iconic Big Banana.",
+          "back_image": "self-drive-slider-6.webp"
+        },
+        {
+          "title": "The Great Eastern Drive",
+          "description": "Tasmania is rich in natural beauty, from snow-capped mountains to sapphire-blue bays. Experience the island's coastal wonders on the Great Eastern Drive, starting in Hobart and heading north to the Bay of Fires with its pristine beaches. Explore the sandstone ruins of the Port Arthur convict settlement and marvel at the stunning Wineglass Bay.",
+          "back_image": "self-drive-slider-7.webp"
+        },
+        {
+          "title": "The Nullarbor Plain",
+          "description": "If you want to experience Australia’s vast open spaces, consider the Nullarbor Plain along the Great Australian Bight. This region offers unique adventures, from exploring the Eyre Peninsula’s wild coast to playing on the world’s longest golf course. You can also visit historic gold mining towns, discover caves, and see the remains of a crashed space station. The Nullarbor Plain is a must-visit for an unforgettable Aussie road trip.",
+          "back_image": "self-drive-slider-8.webp"
+        },
+        {
+          "title": "The Gibb River Road",
+          "description": "The Kimberley's heart is as stunning as its coastline. The iconic Gibb River Road, from Derby to Kununurra, offers an unforgettable outback journey, featuring remote gorges, dramatic ridges, and a sense of freedom. Embark on a 4WD adventure to see unique boab trees, the rugged Cockburn Range, and tranquil waterholes.",
+          "back_image": "self-drive-slider-9.webp"
+        },
+        {
+          "title": "The Southwest Edge",
+          "description": "The journey from Perth to Esperance features stunning white beaches, crystal-clear waters, towering trees, and excellent wineries. Experience the beauty and tranquility of the Southwest Edge road trip. Visit beach-loving kangaroos at Lucky Bay, walk the treetop suspension bridge at the Valley of the Giants, and look for killer whales between late January and April. This is just the beginning of your adventure!",
+          "back_image": "self-drive-slider-10.webp"
+        }
+      ]
+    }
+  }
+}

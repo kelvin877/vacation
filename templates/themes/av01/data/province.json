@@ -1,0 +1,161 @@
+{
+  "our_vision": {
+    "title": "What You Will Receive",
+    "subtitle": "Explore our vision of travel and the adventures it can bring!",
+    "back_image": "dots-map-bg.webp",
+    "items": [
+      {
+        "title": "Tailored Adventures",
+        "description": "Enjoy the flexibility to design your own itinerary and make spontaneous changes as you go.",
+        "icon_img": "adventure.svg"
+      },
+      {
+        "title": "Expert Planning",
+        "description": "With their deep local expertise, our Destination Experts personalize every experience to fit your preferences, ensuring you make the most of your time",
+        "icon_img": "exp-planning.svg"
+      },
+      {
+        "title": "Unmatched Support",
+        "description": "Our renowned Client Experience team is available 24/7 to ensure every aspect of your trip goes smoothly and exceeds expectations.",
+        "icon_img": "thumb-support.svg"
+      },
+      {
+        "title": "We love your travel style",
+        "description": "Whether you want to explore a destination in a group or independently, dive into local culture, or discover a world-class city, We have the perfect Travel Style for you",
+        "icon_img": "travel-suitcase.svg"
+      }
+    ]
+  },
+  "blog": {
+    "title": "Travel Inspiration",
+    "subtitle": "Explore our vision of travel and the adventures it can bring!",
+    "back_image": "dots-map-bg.webp"
+  },
+  "feedback": {
+    "title": "Real Experience",
+    "subtitle": "Real Feedback",
+    "description": "Authentic travel stories from our guests, sharing their unforgettable journeys with us.",
+    "sec_image": "google-review.webp",
+    "sec_image2": "feefo.webp",
+    "back_image": "slider.webp"
+  },
+  "waytotravelsec": {
+    "NTdestination": {
+      "keyword-url": "Wildlife",
+      "title": "New Brunswick’s Popular Destinations",
+      "subtitle": "Discover",
+      "description1": "Ready to unlock the magic of this wonderful province? Anderson Vacations invites you to discover New Brunswick through expertly crafted journeys that cater to your every desire. With our deep local expertise, we design personalized itineraries that highlight the very best of New Brunswick's natural landmarks, its vibrant Acadian Coast, its delectable food scene, and profound Indigenous cultural immersions. Whether you dream of a self-drive adventure, a curated small group tour, or a custom-designed escape, let Anderson Vacations guide you to an unforgettable Canadian experience.",
+      "back_image": "wildlife-banner.webp",
+      "places": [
+        {
+          "title": "Bay of Fundy",
+          "description": "The Bay of Fundy experiences the world's highest tides, which can rise to 16 metres (52.5 ft.)—160 billion tonnes of seawater flow twice daily in and out of the bay.",
+          "back_image": "bay-of-fundy-img.webp"
+        },
+        {
+          "title": "Hopewell Rocks",
+          "description": "New Brunswick's premier destination showcases the impressive power of the Bay of Fundy tides. The famous flowerpot rocks, sculpted over thousands of years by the sea, demonstrate this natural phenomenon's magnitude within just six hours between high and low tides.",
+          "back_image": "hopewell-rocks-img.webp"
+        },
+        {
+          "title": "Fredericton",
+          "description": "The capital of New Brunswick is a riverfront city just off the coast of the Atlantic Ocean. More than 120 kilometres of trails create a scenic network for outdoor exploration alongside the Wolastoq (“Beautiful River” in Maliseet) before it flows into the Bay of Fundy.",
+          "back_image": "fredericton-img.webp"
+        },
+        {
+          "title": "Saint John Region",
+          "description": "The region includes a major port city on the world-famous Bay of Fundy and vibrant surrounding communities. It comprises the City of Saint John, Quispamsis, Rothesay, Grand Bay-Westfield, Hampton, Fundy-St: Martins, and the Fundy Rural District.",
+          "back_image": "saint-john-region-img.webp"
+        },
+        {
+          "title": "Moncton",
+          "description": "Atlantic Canada's premier destination for entertainment. Indulge in culinary delights and fine dining experiences, explore shopping venues, enjoy an exciting nightlife, and find fun for the whole family. Conveniently situated near 13 of New Brunswick's top attractions.",
+          "back_image": "moncton-img.webp"
+        },
+        {
+          "title": "Miramichi",
+          "description": "Known for its notable salmon fishing and local hospitality, this city offers visitors a chance to enjoy outdoor activities. Visiting Miramichi and its valley allows one to appreciate nature and experience a sense of renewal.",
+          "back_image": "miramichi-img.webp"
+        },
+        {
+          "title": "Saint Andrews by the Sea",
+          "description": "It has long been one of New Brunswick's premier vacation destinations. Whether you check in at the world-famous Algonquin Resort and play a round of golf on the signature golf course designed by Thomas McBroom or choose a seaside cottage, motel, B&B, or bring your RV to the Kiwanis Campground, let Saint Andrews welcome you to our friendly town. Many seaside adventures await!.",
+          "back_image": "saint-andrews-by-the-sea-img.webp"
+        },
+        {
+          "title": "Shediac",
+          "description": "Start your stay in Shediac by enjoying fresh lobster. This vacation spot on New Brunswick's eastern shore is famous for lobster fishing, processing, live-lobster tanks, and the Lobster Festival. Don't miss taking a photo with The World's Largest Lobster!.",
+          "back_image": "shediac-img.webp"
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions (FAQs)",
+    "subtitle": "About Travelling To New Brunswick",
+    "side_icon": "message-icon.svg",
+    "side_title": "Do you have more questions?",
+    "side_description": "If you still have questions or need more information, feel free to ask! Simply fill out the form below, and our team will get back to you with the answers you need",
+    "button_title": "Ask A Question",
+    "call_up_title": "YOU CAN CALL US AT",
+    "question_block": [
+      {
+        "block_title": "Northern Territory",
+        "question": [
+          {
+            "question": "What are the best scenic drives in New Brunswick?",
+            "description": "The Fundy Coastal Drive offers breathtaking views of the Bay of Fundy, while the Acadian Coastal Drive showcases charming fishing villages and sandy beaches."
+          },
+          {
+            "question": "Where can I see the highest tides in the world?",
+            "description": "The Bay of Fundy is renowned for its extreme tides, and Hopewell Rocks is one of the best locations to witness them."
+          },
+          {
+            "question": "What are some must-visit national parks?",
+            "description": "Fundy National Park and Kouchibouguac National Park are excellent options for hiking, wildlife spotting, and outdoor adventures."
+          },
+          {
+            "question": "Is New Brunswick a good destination for whale watching?",
+            "description": "Yes! The Bay of Fundy attracts up to 12 species of whales, making it a prime location for whale-watching tours."
+          },
+          {
+            "question": "What unique attractions can be found in New Brunswick?",
+            "description": "Magnetic Hill in Moncton, the Reversing Falls in Saint John, and the world's largest lobster sculpture in Shediac are all worth a visit."
+          },
+          {
+            "question": "What are the best seafood dishes to try?",
+            "description": "New Brunswick is known for its fresh lobster, scallops, and Atlantic salmon. Be sure to try a traditional Acadian seafood chowder."
+          },
+          {
+            "question": "How can I get around New Brunswick?",
+            "description": "Renting a car is the best way to explore the province, but bus services and regional flights are also available."
+          },
+          {
+            "question": "Are there any cultural festivals worth attending?",
+            "description": "Yes! The Acadian Festival in Caraquet and the Harvest Jazz & Blues Festival in Fredericton are popular events."
+          },
+          {
+            "question": "What is the time zone in New Brunswick?",
+            "description": "New Brunswick falls within the Atlantic Time Zone (UTC/GMT -4 hours) and adheres to daylight saving time."
+          },
+          {
+            "question": "What is the sales tax in New Brunswick?",
+            "description": "The Harmonized Sales Tax (HST) in New Brunswick is 15%, encompassing federal and provincial components."
+          },
+          {
+            "question": "When is the best time to visit?",
+            "description": "Summer (June to August) has warm weather and many outdoor activities, while fall (September to October) features scenic foliage."
+          }
+        ]
+      }
+    ]
+  },
+  "contact_us": {
+    "title": "Let's Start a Conversation",
+    "subtitle": "Have questions or need assistance? Our team is here to help with your travel plans.",
+    "call_top_text": "or call us toll free",
+    "call_number": "1-866-347-6881",
+    "call_link": "tel:18663476881",
+    "back_image": "contact-bg.webp"
+  }
+}

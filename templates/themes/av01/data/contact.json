@@ -1,0 +1,85 @@
+{
+"contact_us": {
+    "title": "HAVE ANY QUESTIONS?",
+    "subtitle": "Drop A Message",
+    "description": "We’re here to help! Fill out the contact form below with your queries, and our team will get back to you as soon as possible. Let’s make your travel plans seamless and stress-free!",
+    "back_image": "contact-us-bg.webp"
+},
+"contact_details_sec1": {
+    "title": "Office Location",
+    "icon_img": "location-icon.svg",
+    "addresses": [
+          {
+            "Location": "Canada",
+            "link": "https://maps.app.goo.gl/2zHuDPGaYE8pJP5A6",
+            "address_text": "CALGARY : 303 - 1117 1st SW, Calgary, Alberta T2R 0T9"
+          }
+    ]
+},
+"contact_details_sec2": {
+    "title": "Send An Email",
+    "icon_img": "mail-icon.svg",
+    "emails": [
+          {
+            "text": "Send us email at",
+            "link": "mailto:bookings@andersonvacations.ca",
+            "email_text": "bookings@andersonvacations.ca"
+          }
+    ]
+},
+"contact_details_sec3": {
+    "title": "Have Any Questions?",
+    "subtitle": "Reach out us by calling us directly on these contact numbers",
+    "tollfree_title": "Toll Free: 1-866-347-6881",
+    "tollfree_link": "tel:18663476881",
+    "local": "Local: 403-245-6200",
+    "local_link": "tel:4032456200",
+    "icon_img": "call-icon.svg",
+
+    "socials_link": [
+        {
+        "title": "facebook",
+        "link": "https://www.facebook.com/AndersonVacationsCA",
+        "icon_img": "<i class='fa-brands fa-facebook-f text-white'></i>"
+        },
+        {
+        "title": "instagram",
+        "link": "https://www.instagram.com/andersonvacations/",
+        "icon_img": "<i class='fa-brands fa-instagram text-white'></i>"
+        },
+        {
+        "title": "pinterest",
+        "link": "https://ca.pinterest.com/andersonvacationscanada/",
+        "icon_img": "<i class='fa-brands fa-pinterest text-white'></i>"
+        },
+        {
+        "title": "linkedin",
+        "link": "https://ca.linkedin.com/company/anderson-vacations-canada",
+        "icon_img": "<i class='fa-brands fa-linkedin-in text-white'></i>"
+        }
+    ]
+    
+},
+"contact_details_sec4": {
+    "title": "Hours of Operation",
+    "note": "If our offices are closed, including on weekends and holidays, our main phone lines will clearly say \"we are closed.\" In the event of an emergency, stay on the line for the option to contact our After-Hours Helpline, where assistance is always available.",
+    "icon_img": "hours-icon.svg",
+    "days": [
+          {
+            "text": "Monday - Friday",
+            "text2": "9:00 AM - 5:00 PM MST"
+          },
+          {
+            "text": "Saturday - Sunday",
+            "text2": "CLOSED"
+          }
+    ]
+},
+"newsletter": {
+    "title": "Don’t Miss a Thing",
+    "subtitle": "Join our community and receive the best travel inspiration and offers.",
+    "back_image": "newsletter-bg.webp"
+},
+"map_link": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10034.427883387589!2d-114.0660857!3d51.0418794!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53717002c420a449%3A0x8d4dda9e305794!2sAnderson%20Vacations!5e0!3m2!1sen!2sin!4v1733907908078!5m2!1sen!2sin"
+
+}

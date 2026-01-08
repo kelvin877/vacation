@@ -1,0 +1,46 @@
+{
+  "contact_us": {
+    "title": "Let's Start a Conversation",
+    "subtitle": "Have questions or need assistance? Our team is here to help with your travel plans.",
+    "buttitle": "Get in touch",
+    "call_top_text": "or call us toll free",
+    "call_number": "1-866-347-6881",
+    "call_link": "tel:18663476881",
+    "back_image": "contact-bg.webp"
+  },
+    "footer": {
+        "description": "At Anderson Vacations, our passion for the wilderness is the heart of everything we do. We believe that everyone deserves to experience the magic of Canada & Alaska.",
+        "menu_1_title": "Resources",
+        "menu_2_title": "Regions",
+        "foot_box_title": "Get in touch",
+        "foot_box_tollfree_title": "Toll Free: 1-866-347-6881",
+        "foot_box_tollfree_link": "tel:18663476881",
+        "foot_box_local": "Local: 403-245-6200",
+        "foot_box_local_link": "tel:4032456200",
+        "foot_box_address": "303, 1117 1st Street SW <br> Calgary, AB | T2R 0T9",
+        "map_link": "https://maps.app.goo.gl/2zHuDPGaYE8pJP5A6",
+        "socials_link": [
+          {
+            "title": "facebook",
+            "link": "https://www.facebook.com/AndersonVacationsCA",
+            "icon_img": "<i class='fa-brands fa-facebook-f text-white'></i>"
+          },
+          {
+            "title": "instagram",
+            "link": "https://www.instagram.com/andersonvacations/",
+            "icon_img": "<i class='fa-brands fa-instagram text-white'></i>"
+          },
+          {
+            "title": "pinterest",
+            "link": "https://ca.pinterest.com/andersonvacationscanada/",
+            "icon_img": "<i class='fa-brands fa-pinterest text-white'></i>"
+          },
+          {
+            "title": "linkedin",
+            "link": "https://ca.linkedin.com/company/anderson-vacations-canada",
+            "icon_img": "<i class='fa-brands fa-linkedin-in text-white'></i>"
+          }
+        ],
+        "back_image": ""
+      }
+}

@@ -1,0 +1,352 @@
+{
+    "carousel":[
+      {
+        "title": "THE WELCOME IS <span>WARM IN Australia.</span>",
+        "title2": "",
+        "title3": "<span>come and say</span>",
+        "icon_img": "gday.svg",
+        "back_image": "australia-banner-1.webp",
+        "back_image_alt": "View of the Sydney Opera House with the river"
+      },
+      {
+        "title": "THE WELCOME IS <span>WARM IN Australia.</span>",
+        "title2": "",
+        "title3": "<span>come and say</span>",
+        "icon_img": "gday.svg",
+        "back_image": "australia-banner-2.webp",
+        "back_image_alt": "People admiring the Sydney Opera House from a distance on a sunny day"
+      },
+      {
+        "title": "THE WELCOME ",
+        "title2": "IS WARM IN Australia.",
+        "title3": "<span>come and say</span>",
+        "icon_img": "gday.svg",
+        "back_image": "australia-banner-3.webp",
+        "back_image_alt": "A breathtaking view of URU mountain during sunset"
+      },
+      {
+        "title": "THE WELCOME ",
+        "title2": "IS WARM IN Australia.",
+        "title3": "<span>come and say</span>",
+        "icon_img": "gday.svg",
+        "back_image": "australia-banner-4.webp",
+        "back_image_alt": "A stunning view of Heart Reef"
+      },
+      {
+        "title": "THE WELCOME IS <span>WARM IN Australia.</span>",
+        "title2": "",
+        "title3": "<span>come and say</span>",
+        "icon_img": "gday.svg",
+        "back_image": "australia-banner-5.webp",
+        "back_image_alt": "View of the Sydney Harbour Bridge and the Sydney Opera House"
+      },
+      {
+        "title": "THE WELCOME",
+        "title2": "IS WARM IN Australia.",
+        "title3": "<span>come and say</span>",
+        "icon_img": "gday.svg",
+        "back_image": "australia-banner-6.webp",
+        "back_image_alt": "Melbourne cityscape with the Eureka Tower"
+      },
+      {
+        "title": "THE WELCOME",
+        "title2": "IS WARM IN Australia.",
+        "title3": "<span>come and say</span>",
+        "icon_img": "gday.svg",
+        "back_image": "australia-banner-7.webp",
+        "back_image_alt": "A hot air balloon flying over Melbourne's skyline"
+      }
+    ],
+    "about_region": {
+      "title": "LET’S PLAN YOUR TRIP TO",
+      "icon_image": "about.webp",
+      "back_image": "koala.jpg",
+      "modal_image": "region-australia.webp"
+    },
+    "feature_trips": {
+      "title": "Our trending Small Group Tours",
+      "subtitle": "Most Popular Australia Trips",
+      "back_image": ""
+    },
+    "service": {
+      "title": "Multiple options to",
+      "subtitle": "Explore",
+      "back_image": "dots-map-bg.webp",
+      "items": [
+        {
+          "title": "Wildlife",
+          "description": "Discover the incredible uniqueness of Australia’s wildlife and immerse yourself in unforgettable experiences that bring you face-to-face with these remarkable creatures.",
+          "icon_img": "wildlife.svg",
+          "link": "wildlife"
+        },
+        {
+          "title": "Food and wine",
+          "description": "Australian cuisine emphasizes quality ingredients, their producers, and the stunning landscapes in which they are enjoyed. Australia is also famous for its wine, taking you to its finest regions.",
+          "icon_img": "wine.svg",
+          "link": "wine"
+        },
+        {
+          "title": "Cultural",
+          "description": "From dynamic street art to renowned museums and iconic opera performances, Australia is a vibrant tapestry of cultural treasures waiting to inspire.",
+          "icon_img": "cultural.svg",
+          "link": "cultural"
+        },
+        {
+          "title": "Soft Adventure",
+          "description": "Enjoy the flexibility to design your own itinerary and make spontaneous changes as you go.",
+          "icon_img": "adventure.svg",
+          "link": "soft-adventure"
+        },
+        {
+          "title": "Train Travel",
+          "description": "Enjoy the flexibility to design your own itinerary and make spontaneous changes as you go.",
+          "icon_img": "train.svg",
+          "link": "rail"
+        },
+        {
+          "title": "Self-drive",
+          "description": "A self-drive tour in Australia is an inspiring way to explore the country’s stunning landscapes and rich culture. Travel at your own pace, stopping to embrace the sights and sounds, from the rugged outback to the lush rainforests, and discover the unique wildlife and diverse beauty Australia has to offer.",
+          "icon_img": "road-trip.svg",
+          "link": "self-drive"
+        }
+      ]
+    },
+    "destinations": {
+      "title": "CHOOSE YOUR",
+      "subtitle": "Destination",
+      "button_text": "VIEW ALL DESTINATIONS"
+    },
+    "blog": {
+      "title": "Travel Inspiration",
+      "subtitle": "Explore our vision of travel and the adventures it can bring!",
+      "back_image": "dots-map-bg.webp"
+    },
+    "our_vision": {
+      "title": "What You Will Receive",
+      "subtitle": "Explore our vision of travel and the adventures it can bring!",
+      "back_image": "dots-map-bg.webp",
+      "items": [
+        {
+          "title": "Tailored Adventures",
+          "description": "Enjoy the flexibility to design your own itinerary and make spontaneous changes as you go.",
+          "icon_img": "adventure.svg"
+        },
+        {
+          "title": "Expert Planning",
+          "description": "With their deep local expertise, our Destination Experts personalize every experience to fit your preferences, ensuring you make the most of your time",
+          "icon_img": "exp-planning.svg"
+        },
+        {
+          "title": "Unmatched Support",
+          "description": "Our renowned Client Experience team is available 24/7 to ensure every aspect of your trip goes smoothly and exceeds expectations.",
+          "icon_img": "thumb-support.svg"
+        },
+        {
+          "title": "We love your travel style",
+          "description": "Whether you want to explore a destination in a group or independently, dive into local culture, or discover a world-class city, We have the perfect Travel Style for you",
+          "icon_img": "travel-suitcase.svg"
+        }
+      ]
+    },
+    "feedback": {
+      "title": "Real Experience",
+      "subtitle": "Real Feedback",
+      "description": "Authentic travel stories from our guests, sharing their unforgettable journeys with us.",
+      "sec_image": "google-review.webp",
+      "sec_image2": "feefo.webp",
+      "back_image": "slider.webp"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions (FAQs)",
+      "subtitle": "About Traveling to Australia",
+      "side_icon": "message-icon.svg",
+      "side_title": "Do you have more questions?",
+      "side_description": "If you still have questions or need more information, feel free to ask! Simply fill out the form below, and our team will get back to you with the answers you need",
+      "button_title": "Ask A Question",
+      "call_up_title": "YOU CAN CALL US AT",
+      "question_block": [
+        {
+          "block_title": "Travel Requirements",
+          "question": [
+            {
+              "question": "Do I need a visa to enter Australia?",
+              "description": "Yes, most visitors require a visa. Options include the eVisitor (subclass 651) or ETA (Electronic Travel Authority)."
+            },
+            {
+              "question": "Are there any vaccination or health requirements?",
+              "description": "Routine vaccinations are generally sufficient but check current health advisories."
+            },
+            {
+              "question": "What items am I prohibited from bringing into Australia?",
+              "description": "Australia has strict biosecurity laws. Avoid bringing fresh food, seeds, and animal products."
+            },
+            {
+              "question": "What’s the time difference between Australia and my country?",
+              "description": "Australia has multiple time zones, ranging from UTC+8 to UTC+11, depending on the region and daylight-saving time."
+            },
+            {
+              "question": "What currency is used in Australia?",
+              "description": "The Australian Dollar (AUD) is the official currency."
+            }
+          ]
+        },
+        {
+          "block_title": "Best Time to Visit",
+          "question": [
+            {
+              "question": "What is the best season to visit Australia?",
+              "description": "Spring (September–November) and autumn (March–May) are ideal for most regions, offering mild weather and fewer crowds."
+            },
+            {
+              "question": "Are Australian summers too hot?",
+              "description": "Summers (December–February) can be very hot, especially in the outback and northern areas. Coastal regions remain comfortable."
+            }
+          ]
+        },
+        {
+          "block_title": "Transportation",
+          "question": [
+            {
+              "question": "What’s the easiest way to travel between cities in Australia?",
+              "description": "Domestic flights are the quickest, but trains and buses are good for budget travel."
+            },
+            {
+              "question": "Is it worth renting a car in Australia?",
+              "description": "Yes, renting a car is ideal for exploring regional areas and road trip routes like the Great Ocean Road."
+            },
+            {
+              "question": "Are there toll roads in Australia?",
+              "description": "Yes, especially in major cities like Sydney, Melbourne, and Brisbane. Use electronic toll passes for convenience."
+            },
+            {
+              "question": "Can I use my foreign driver’s license in Australia?",
+              "description": "Yes, but some states may require an international driving permit (IDP)."
+            },
+            {
+              "question": "What side of the road do Australians drive on?",
+              "description": "Australians drive on the left-hand side of the road."
+            }
+          ]
+        },
+        {
+          "block_title": "Costs and Budgeting",
+          "question": [
+            {
+              "question": "Is Australia an expensive travel destination?",
+              "description": "Australia can be costly. Expect to spend AUD 100–200 daily for mid-range travel."
+            },
+            {
+              "question": "How can I save money while traveling in Australia?",
+              "description": "Use public transport, stay in hostels, and take advantage of free activities like beach visits or city walks."
+            },
+            {
+              "question": "Are credit cards widely accepted?",
+              "description": "Yes, but it’s good to carry some cash for small purchases in rural areas."
+            }
+          ]
+        },
+        {
+          "block_title": "Safety and Wildlife",
+          "question": [
+            {
+              "question": "Is Australia safe for solo travelers?",
+              "description": "Yes, Australia is one of the safest countries for solo travel."
+            },
+            {
+              "question": "How can I stay safe when swimming?",
+              "description": "Swim only at patrolled beaches and follow lifeguard instructions. Be aware of riptides and marine stingers in northern waters."
+            },
+            {
+              "question": "What should I do if I encounter dangerous animals?",
+              "description": "Keep your distance from wildlife and follow safety advice in national parks."
+            },
+            {
+              "question": "Can I see kangaroos and koalas in the wild?",
+              "description": "Yes, kangaroos are common in rural areas, and koalas can be spotted in specific regions like Queensland and Victoria."
+            }
+          ]
+        },
+        {
+          "block_title": "Cultural Tips",
+          "question": [
+            {
+              "question": "What is the tipping culture in Australia?",
+              "description": "Tipping is not mandatory but appreciated for good service in restaurants or taxis."
+            },
+            {
+              "question": "How do Australians typically greet each other?",
+              "description": "A casual “G’day” or “Hi” is common. A firm handshake is appropriate for formal introductions."
+            }
+          ]
+        },
+        {
+          "block_title": "Attractions",
+          "question": [
+            {
+              "question": "What are Australia’s must-see landmarks?",
+              "description": "Don’t miss Sydney Opera House, Uluru, the Great Barrier Reef, and Tasmania’s wilderness."
+            },
+            {
+              "question": "Are Aboriginal cultural experiences available?",
+              "description": "Yes, many regions offer guided tours and experiences led by Aboriginal communities."
+            },
+            {
+              "question": "What are the best spots for wildlife encounters?",
+              "description": "Visit Kangaroo Island, Daintree Rainforest, or Phillip Island for unique animal experiences."
+            },
+            {
+              "question": "Where are the best beaches in Australia?",
+              "description": "Bondi Beach, Whitehaven Beach, and Cable Beach are popular options."
+            },
+            {
+              "question": "Is it better to book tours in advance?",
+              "description": "Yes, especially for popular attractions like the Great Barrier Reef or Uluru."
+            }
+          ]
+        },
+        {
+          "block_title": "Connectivity",
+          "question": [
+            {
+              "question": "Will my phone work in Australia?",
+              "description": "Most modern phones work in Australia but check for compatibility with Australian networks."
+            },
+            {
+              "question": "Should I buy a local SIM card?",
+              "description": "Yes, local SIM cards from Telstra, Optus, or Vodafone are great for staying connected."
+            },
+            {
+              "question": "Will I have internet access in remote areas?",
+              "description": "Wi-Fi and mobile coverage can be limited in remote regions, so plan accordingly."
+            }
+          ]
+        },
+        {
+          "block_title": "Food and Drink",
+          "question": [
+            {
+              "question": "What foods should I try in Australia?",
+              "description": "Sample meat pies, Pavlova, Vegemite, and fresh seafood like barramundi and oysters."
+            },
+            {
+              "question": "Can I find vegetarian or vegan options in Australia?",
+              "description": "Yes, major cities have excellent vegetarian and vegan-friendly restaurants."
+            },
+            {
+              "question": "Is the drinking water safe?",
+              "description": "Tap water is safe to drink throughout Australia."
+            }
+          ]
+        }
+      ]
+    },
+
+    "contact_us": {
+      "title": "Let's Start a Conversation",
+      "subtitle": "Have questions or need assistance? Our team is here to help with your travel plans.",
+      "call_top_text": "or call us toll free",
+      "call_number": "1-866-347-6881",
+      "call_link": "tel:18663476881",
+      "back_image": "contact-bg.webp"
+    }
+  }

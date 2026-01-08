@@ -1,0 +1,107 @@
+<?php
+$notFound = false;
+
+$keywordID  =   array_key_first($keywordPages); //Current Keyword
+$keyword    =   $keywordPages[$keywordID]; 
+
+if(empty($keyword['KeywordsLocationsName'])){
+    $notFound = true;
+    Redirect_404();
+}else{
+    if(file_exists(IMAGE_PATH."keywordslocations/banner/" . $keywordID . ".jpg")){
+        $tourBackground     =   IMAGE_URL."keywordslocations/banner/".$keywordID.".jpg";
+    }
+
+    $searchQueries  =  array(
+        "Region"         => (!empty($keyword['RegionIDs']))? $keyword['RegionIDs'] : "",
+        "Destination"    => (!empty($keyword['DestinationIDs']))? $keyword['DestinationIDs'] : "",
+        "Province"       => (!empty($keyword['ProvinceIDs']))? $keyword['ProvinceIDs'] : "",
+        "Place"          => (!empty($keyword['PlaceIDs']))? $keyword['PlaceIDs'] : "",
+        "Keyword"        => (!empty($keyword['KeywordIDs']))? $keyword['KeywordIDs'] : "",
+        "TourType"       => (!empty($keyword['TourTypeIDs']))? $keyword['TourTypeIDs'] : ""
+    );
+    if ($keywordID != '89') {
+        $keywordTours   =   [];
+		$keywordTours   =   $object->getPopularTripsKeywordLocations($searchQueries, $_SESSION['DepartureCountry'], $keywordID, $keyword['ShowPopularTripsOnly'] == 'Y' ? true : false);
+
+        $zrkeywordTours   =   $objectZin->getPopularTripsKeywordLocationsNew($searchQueries, $_SESSION['DepartureCountry'], $keywordID, $keyword['ShowPopularTripsOnly'] == 'Y' ? true : false);
+    } else if ($keywordID == '89') {
+        $multiDayTourList   =   array("'12BS'", "'7DRM'", "'4DBJ'", "'3DCS'", "'12RCS'");
+        $twoDayTourList     =   array("'2DBL'", "'2DDH'", "'2DHE'", "'2DSA'");
+        $oneDayTourList     =   array("'1DCB'", "'1DCM'", "'1DCS'", "'1DCW'", "'1DHP'", "'1DZB'", "'1DBL'");
+
+        $multiDayTours  =   $object->getPopularTripsKeywordLocations($searchQueries, $_SESSION['DepartureCountry'], $keywordID, false, $multiDayTourList);
+        $twoDayTours    =   $object->getPopularTripsKeywordLocations($searchQueries, $_SESSION['DepartureCountry'], $keywordID, false, $twoDayTourList);
+        $oneDayTours    =   $object->getPopularTripsKeywordLocations($searchQueries, $_SESSION['DepartureCountry'], $keywordID, false, $oneDayTourList, true);
+
+        $zrmultiDayTours  =   $objectZin->getPopularTripsKeywordLocationsNew(null, $_SESSION['DepartureCountry'], 89, false, $multiDayTourList);
+        $zrtwoDayTours    =   $objectZin->getPopularTripsKeywordLocationsNew(null, $_SESSION['DepartureCountry'], 89, false, $twoDayTourList);
+        $zroneDayTours    =   $objectZin->getPopularTripsKeywordLocationsNew(null, $_SESSION['DepartureCountry'], 89, false, $oneDayTourList, true);
+    }
+    $keywordsLocationsName                      =   stripslashes($keyword['KeywordsLocationsName']);
+    $keywordsLocationsShortDescription          =   stripslashes($keyword['KeywordsLocationsShortDescription']);
+    $keywordsLocationsDescription               =   stripslashes($keyword['KeywordsLocationsDescription']);
+    $keywordsLocationsMetaTitle                 =   stripslashes($keyword['KeywordsLocationsMetaTitle']);
+    $keywordsLocationsMetaDescription           =   stripslashes($keyword['KeywordsLocationsMetaDescription']);
+	$KeywordsLocationsGoogleMap           		=   $keyword['KeywordsLocationsGoogleMap'];
+	$KeywordsLocationsGoogleMapCheck           	=   $keyword['KeywordsLocationsGoogleMapCheck'];
+	$KeywordsLocationsHideFromSimilarTours      =   $keyword['HideFromSimilarTours'];
+	
+	if(isset($_GET['key'])) {
+	print_r($keyword);
+	}
+	
+	if(file_exists(IMAGE_PATH.'keywordslocations/map/'.$keywordID.'.jpg') || (!empty($KeywordsLocationsGoogleMap) && ($KeywordsLocationsGoogleMapCheck=='Y'))) {
+		$showmap=true;
+	} else {
+		$showmap=false;	
+	}
+
+	if($KeywordsLocationsHideFromSimilarTours=='N') {
+		//Get other keywords
+		$similarKeywordsLocations = $object->getSimilarKeywordsLocations(array("CurrentKeywordsLocations" => $_GET['page']));
+	}
+	
+	$subtract	=	0;
+	if(count($keywordTours) == 0) {
+		$subtract++;
+	}
+	if(count($similarKeywordsLocations) ==  0) {
+		$subtract++;
+	}
+	$numArray	=	array(
+		0=>'four',
+		1=>'three',
+		2=>'two'
+	);
+}
+
+
+$bodyName	            = toCamelCase($pageName);
+
+//Define Meta
+if(!$notFound && !empty($keyword['KeywordsLocationsMetaTitle'])) $metaTitles[$pageName]  =   $keyword['KeywordsLocationsMetaTitle'];
+else if(!$notFound && empty($keyword['KeywordsLocationsMetaTitle'])) $metaTitles[$pageName]  =   $keyword['KeywordsLocationsName'];
+else $metaTitles[$pageName]		=	'No Region Found';
+
+$metaDescriptions[$pageName]    =   (empty($keyword['KeywordsLocationsMetaDescription']))? $keyword['KeywordsLocationsMetaDescription'] : NULL;
+$metaKeywords[$pageName]        =   NULL;
+
+// require_once(TEMPLATE_PATH . 'home.php');
+
+//Zinreet - Load page from theme folder instead of templates folder
+//if file exists in theme folder, load it, otherwise load from templates folder 
+// defines file for contents
+
+
+if($keywordID == 82){
+	$controllerFile = CONTROLLER_PATH . $pageName . '.php';
+	if(file_exists($controllerFile)) {
+		require_once($controllerFile);
+	}
+	loadThemePage($pageName, $pageContent);
+}
+else{
+	require_once(TEMPLATE_PATH . 'home.php');
+}
+?>

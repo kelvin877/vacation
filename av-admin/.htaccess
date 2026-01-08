@@ -1,0 +1,148 @@
+
+
+## blocking access from libwww-perl ##
+RewriteCond %{HTTP_USER_AGENT} libwww-perl.*
+RewriteRule .* – [F,L]
+
+# For security reasons, Option followsymlinks cannot be overridden.
+#Options +FollowSymlinks
+
+Options +SymLinksIfOwnerMatch
+
+<IfModule mod_rewrite.c>
+	RewriteEngine on
+	
+	## redirecting non-https OR non-www ###
+	#RewriteCond %{HTTPS} !=on [OR]
+	#RewriteCond %{HTTP_HOST} !^(www\.andersonvacations\.ca)?$
+	#RewriteRule .* https://www.andersonvacations.ca%{REQUEST_URI} [R=301,L]
+
+	RewriteRule ^([^\.]+)?$ index.php?page=$1&%{QUERY_STRING} [L]
+	
+	
+	
+</IfModule>
+
+### Redirecting ###
+ErrorDocument 400 /error?error=err400
+ErrorDocument 401 /error?error=err401
+ErrorDocument 403 /error?error=err403
+ErrorDocument 404 /error?error=err404
+ErrorDocument 500 /error?error=err500
+
+
+#### compress output ####
+<ifModule mod_deflate.c>
+	<ifModule mod_headers.c>
+    	Header set Connection keep-alive
+	</ifModule>
+    <filesMatch "\.(js|css|html|php|eot|otf|svg|ttf|woff|xml|pdf)$">
+        SetOutputFilter DEFLATE
+    </filesMatch>
+</ifModule>
+
+
+
+### Caching ###
+<IfModule mod_mime.c>
+	AddType text/richtext .rtf .rtx
+	AddType image/svg+xml .svg .svgz
+	AddType application/vnd.ms-fontobject .eot
+	AddType application/x-font-opentype .otf
+	AddType application/x-font-ttf .ttf
+	AddType application/font-woff .woff
+	AddType text/plain .txt
+	AddType text/xsd .xsd
+	AddType text/xsl .xsl
+	AddType text/xml .xml
+	AddType video/asf .asf .asx .wax .wmv .wmx
+	AddType video/avi .avi
+	AddType image/bmp .bmp
+	AddType application/java .class
+	AddType video/divx .divx
+	AddType application/msword .doc .docx
+	AddType application/x-msdownload .exe
+	AddType image/gif .gif
+	AddType application/x-gzip .gz .gzip
+	AddType image/x-icon .ico
+	AddType image/jpeg .jpg .jpeg .jpe
+	AddType application/vnd.ms-access .mdb
+	AddType audio/midi .mid .midi
+	AddType video/quicktime .mov .qt
+	AddType audio/mpeg .mp3 .m4a
+	AddType video/mp4 .mp4 .m4v
+	AddType video/mpeg .mpeg .mpg .mpe
+	AddType application/vnd.ms-project .mpp
+	AddType application/vnd.oasis.opendocument.database .odb
+	AddType application/vnd.oasis.opendocument.chart .odc
+	AddType application/vnd.oasis.opendocument.formula .odf
+	AddType application/vnd.oasis.opendocument.graphics .odg
+	AddType application/vnd.oasis.opendocument.presentation .odp
+	AddType application/vnd.oasis.opendocument.spreadsheet .ods
+	AddType application/vnd.oasis.opendocument.text .odt
+	AddType audio/ogg .ogg
+	AddType application/pdf .pdf
+	AddType image/png .png
+	AddType application/vnd.ms-powerpoint .pot .pps .ppt .pptx
+	AddType audio/x-realaudio .ra .ram
+	AddType application/x-shockwave-flash .swf
+	AddType application/x-tar .tar
+	AddType image/tiff .tif .tiff
+	AddType audio/wav .wav
+	AddType audio/wma .wma
+	AddType application/vnd.ms-write .wri
+	AddType application/vnd.ms-excel .xla .xls .xlsx .xlt .xlw
+	AddType application/zip .zip
+</IfModule>
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresDefault A0
+	ExpiresByType text/richtext A3600
+	ExpiresByType image/svg+xml A3600
+	ExpiresByType application/vnd.ms-fontobject A3600
+	ExpiresByType application/x-font-opentype A3600
+	ExpiresByType application/x-font-ttf A3600
+	ExpiresByType application/font-woff A3600
+	ExpiresByType text/plain A3600
+	ExpiresByType text/xsd A3600
+	ExpiresByType text/xsl A3600
+	ExpiresByType text/xml A3600
+	ExpiresByType video/asf A31536000
+	ExpiresByType video/avi A31536000
+	ExpiresByType image/bmp A31536000
+	ExpiresByType application/java A31536000
+	ExpiresByType video/divx A31536000
+	ExpiresByType application/msword A31536000
+	ExpiresByType application/x-msdownload A31536000
+	ExpiresByType image/gif A31536000
+	ExpiresByType application/x-gzip A31536000
+	ExpiresByType image/x-icon A31536000
+	ExpiresByType image/jpeg A31536000
+	ExpiresByType application/vnd.ms-access A31536000
+	ExpiresByType audio/midi A31536000
+	ExpiresByType video/quicktime A31536000
+	ExpiresByType audio/mpeg A31536000
+	ExpiresByType video/mp4 A31536000
+	ExpiresByType video/mpeg A31536000
+	ExpiresByType application/vnd.ms-project A31536000
+	ExpiresByType application/vnd.oasis.opendocument.database A31536000
+	ExpiresByType application/vnd.oasis.opendocument.chart A31536000
+	ExpiresByType application/vnd.oasis.opendocument.formula A31536000
+	ExpiresByType application/vnd.oasis.opendocument.graphics A31536000
+	ExpiresByType application/vnd.oasis.opendocument.presentation A31536000
+	ExpiresByType application/vnd.oasis.opendocument.spreadsheet A31536000
+	ExpiresByType application/vnd.oasis.opendocument.text A31536000
+	ExpiresByType audio/ogg A31536000
+	ExpiresByType application/pdf A31536000
+	ExpiresByType image/png A31536000
+	ExpiresByType application/vnd.ms-powerpoint A31536000
+	ExpiresByType audio/x-realaudio A31536000
+	ExpiresByType application/x-shockwave-flash A31536000
+	ExpiresByType application/x-tar A31536000
+	ExpiresByType image/tiff A31536000
+	ExpiresByType audio/wav A31536000
+	ExpiresByType audio/wma A31536000
+	ExpiresByType application/vnd.ms-write A31536000
+	ExpiresByType application/vnd.ms-excel A31536000
+	ExpiresByType application/zip A31536000
+</IfModule>

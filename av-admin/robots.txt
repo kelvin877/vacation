@@ -1,0 +1,11 @@
+User-agent: *
+
+Disallow: /letmein/
+Disallow: /class/
+Disallow: /contents/
+Disallow: /eBlasts/
+Disallow: /fonts/
+Disallow: /includes/
+Disallow: /old-website/
+Disallow: /pages/
+Disallow: /templates/

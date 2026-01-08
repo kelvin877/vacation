@@ -1,0 +1,145 @@
+{
+  "our_vision": {
+    "title": "What You Will Receive",
+    "subtitle": "Explore our vision of travel and the adventures it can bring!",
+    "back_image": "dots-map-bg.webp",
+    "items": [
+      {
+        "title": "Tailored Adventures",
+        "description": "Enjoy the flexibility to design your own itinerary and make spontaneous changes as you go.",
+        "icon_img": "adventure.svg"
+      },
+      {
+        "title": "Expert Planning",
+        "description": "With their deep local expertise, our Destination Experts personalize every experience to fit your preferences, ensuring you make the most of your time",
+        "icon_img": "exp-planning.svg"
+      },
+      {
+        "title": "Unmatched Support",
+        "description": "Our renowned Client Experience team is available 24/7 to ensure every aspect of your trip goes smoothly and exceeds expectations.",
+        "icon_img": "thumb-support.svg"
+      },
+      {
+        "title": "We love your travel style",
+        "description": "Whether you want to explore a destination in a group or independently, dive into local culture, or discover a world-class city, We have the perfect Travel Style for you",
+        "icon_img": "travel-suitcase.svg"
+      }
+    ]
+  },
+  "blog": {
+    "title": "Travel Inspiration",
+    "subtitle": "Explore our vision of travel and the adventures it can bring!",
+    "back_image": "dots-map-bg.webp"
+  },
+  "feedback": {
+    "title": "Real Experience",
+    "subtitle": "Real Feedback",
+    "description": "Authentic travel stories from our guests, sharing their unforgettable journeys with us.",
+    "sec_image": "google-review.webp",
+    "sec_image2": "feefo.webp",
+    "back_image": "slider.webp"
+  },
+  "waytotravelsec": {
+    "NTdestination": {
+      "keyword-url": "Wildlife",
+      "title": "The NT’s Popular Destinations",
+      "subtitle": "Discover",
+      "description1": "Explore the NT, where spectacular landscapes, extraordinary experiences and cultural heritage combine for a holiday that’s different in every sense.",
+      "back_image": "wildlife-banner.webp",
+      "places": [
+        {
+          "title": "Kakadu National Park",
+          "back_image": "kakadu-national-park.webp"
+        },
+        {
+          "title": "Alice Springs",
+          "back_image": "alice-spring.webp"
+        },
+        {
+          "title": "Uluru",
+          "back_image": "uluru-img.webp"
+        },
+        {
+          "title": "Litchfield National Park",
+          "back_image": "litchfield-national-park.webp"
+        },
+        {
+          "title": "Darwin",
+          "back_image": "darwin.webp"
+        },
+        {
+          "title": "Kings Canyon",
+          "back_image": "kings-canyon.webp"
+        },
+        {
+          "title": "Arnhem Land",
+          "back_image": "arnhem-land.webp"
+        },
+        {
+          "title": "Katherine",
+          "back_image": "katherine-river.webp"
+        },
+        {
+          "title": "Nitmiluk National Park",
+          "back_image": "edith-falls.webp"
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions (FAQs)",
+    "subtitle": "About Traveling to Northern Territory",
+    "side_icon": "message-icon.svg",
+    "side_title": "Do you have more questions?",
+    "side_description": "If you still have questions or need more information, feel free to ask! Simply fill out the form below, and our team will get back to you with the answers you need",
+    "button_title": "Ask A Question",
+    "call_up_title": "YOU CAN CALL US AT",
+    "question_block": [
+      {
+        "block_title": "Northern Territory",
+        "question": [
+          {
+            "question": "When is the Best Time to Visit the Northern Territory?",
+            "description": "There's plenty to see and do in the Northern Territory (NT) all year round. The region is divided into two distinct climate zones: the tropical Top End and the semi-arid Red Centre.<br><br> In the Top End, the climate is tropical. Summer lasts from November to April, bringing magnificent thunderstorms, spectacular sunsets, and warmer weather. During this time, you will encounter smaller crowds, as it is considered the low season. This period is ideal for finding great deals on flights, accommodations, and tours.<br><br> From May to October, the Dry Season occurs, characterized by warm and pleasant weather, with sunny days and cooler nights. Visiting during the Dry Season allows you to explore attractions in the surrounding national parks and enjoy the lively sunset markets. Darwin and the Top End come alive during this season, with a packed calendar of events and festivals that attract visitors eager to take advantage of the balmy outdoor celebrations. <br><br> Alice Springs and the Red Centre experience four typical seasons: summer, autumn, winter, and spring. The Red Centre is known for its extreme temperature variations, with hot days in summer (from December to February) and cold nights in winter (from June to August). Temperatures can drop below freezing overnight in winter, making it quite chilly in the desert. Winter is the most popular time to visit, as the days are crisp, cool, and not too hot.<br><br> Spring (September to November) and autumn (March to May) in the Red Centre offer warm days and cool evenings, making them pleasant times to explore the area."
+          },
+          {
+            "question": "Should I Visit the Top End or the Red Centre?",
+            "description": "Whether you're young or old, seeking adventure or hoping to relax, traveling on a budget or ready to splurge, a holiday in the Northern Territory (NT) promises a unique experience. No matter if you choose to visit the Top End, the Red Centre, or are fortunate to explore both, there are countless extraordinary encounters awaiting you in the NT.<br><br> The Top End offers a blend of cosmopolitan and outback experiences, featuring iconic national parks, waterfalls, ancient cultures, unique wildlife, and exceptional local dining. This region is divided into four distinct areas: Darwin, Kakadu, Katherine, and Arnhem Land, each providing its own array of attractions.<br><br> The Red Centre is characterized by breathtaking natural wonders, including Uluru, Kings Canyon, and Kata Tjuta (The Olgas). Alice Springs captures the essence of the Australian outback and serves as an ideal base for adventure. From waterholes and biking to hiking trails, historic centers, wildlife encounters, and four-wheel driving, everything you need for an exciting getaway is easily accessible."
+          },
+          {
+            "question": "Wondering about the best way to explore the Northern Territory? ",
+            "description": "No matter where you’d like to go, we’ve got you covered! You can travel around the NT by air, road, or rail. <br><br> Daily flights connect Darwin, Alice Springs, and Uluru, while Airnorth runs smaller flights to regional centers for added convenience. <br><br> One of the most enjoyable ways to experience the NT is by hitting the road. In fact, 95% of the NT’s attractions are easily accessible via well-maintained roads. Whether you choose a 2WD regular car, a campervan, or an all-terrain 4WD, there's so much to see and do! And if you’re flying into the Territory, you can easily pick up a rental vehicle right at the airport. Don’t forget to check out some of our scenic driving routes! For getting around locally, you have plenty of options, including taxis, airport shuttles, bicycle rentals, and bus networks. <br><br>  If you're looking for a truly unique experience, consider traveling on The Ghan. This remarkable train journey takes you between Adelaide and Darwin, with stops in Alice Springs and Katherine along the way. It offers stunning sights just outside your window!"
+          },
+          {
+            "question": "How do you fly to the NT?",
+            "description": "The Territory's main, modern, and well-equipped airport hubs are in Darwin, Alice Springs, and Yulara (Uluru) for visitors travelling by air. Major domestic and international airlines service the NT, offering passengers easy access to destinations throughout the Territory from nearly anywhere in the world."
+          },
+          {
+            "question": "How do you get to the NT by road?",
+            "description": "Journey to the NT by road along our well-maintained, sealed highways, which offer the most direct routes connecting the NT with cities in South Australia, Queensland, and Western Australia. Once you cross the border into the NT, take the time to explore our driving routes throughout the Territory.<br><br> Despite the vast distances, travelling by bus (coach) to the NT is easy and affordable. Major coach and tour companies run coach services between transport hubs in the NT and destinations in Western Australia, South Australia and Queensland."
+          },
+          {
+            "question": "How do you reach the NT by train?",
+            "description": "The Ghan, one of the world’s great train journeys, is undoubtedly the most romantic way to travel to the NT. It covers a remarkable 2,797 km (1,846 miles) between Adelaide and Darwin, with stops at Alice Springs and Katherine. Enjoy the changing scenery as you journey through the heart of the country, traveling across Central Australia and the outback."
+          },
+          {
+            "question": "How do you travel to the NT by sea? ",
+            "description": "You can also visit Darwin by sea on a once-in-a-lifetime luxury or expedition cruise. With its tropical climate, Darwin offers year-round cruise activity and is a popular port city."
+          },
+          {
+            "question": "General information about crocodiles.",
+            "description": "Saltwater crocodiles, the most well-known of the NT’s wildlife, can be found in rivers and billabongs in the Top End or at wildlife parks throughout the NT. <br><br> Any body of water in the Top End may contain large and potentially dangerous crocodiles. Saltwater crocodiles inhabit both fresh and saltwater environments. Saltwater crocodiles are hazardous – you should never take unnecessary risks in crocodile habitats. <br><br>The Northern Territory Government prioritizes your safety when it comes to crocodiles, but ultimately, how you behave around crocodile habitats is your responsibility. <br><br>Always pay attention to crocodile safety signs and assume they are present, even if you cannot see them. With nearly as many crocodiles as people in the north, you’re sure to encounter them in Territory waterways. <br><br>There are approximately 150,000 saltwater crocodiles and at least 100,000 freshwater crocodiles across northern Australia. "
+          }
+        ]
+      }
+    ]
+  },
+  "contact_us": {
+    "title": "Let's Start a Conversation",
+    "subtitle": "Have questions or need assistance? Our team is here to help with your travel plans.",
+    "call_top_text": "or call us toll free",
+    "call_number": "1-866-347-6881",
+    "call_link": "tel:18663476881",
+    "back_image": "contact-bg.webp"
+  }
+}

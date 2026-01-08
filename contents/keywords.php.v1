@@ -1,0 +1,276 @@
+<div class="bodyWrapper">
+<?php if(!$notFound){?>
+    <div class="largeBackground">
+        <?php if(isset($tourBackground)){?>
+            <img src="<?=$tourBackground?>" alt="<?=$region['RegionBannerImgAlt']?>"  width="1980" height="600" />
+        <?php } ?>
+        <div class="contentWrapper">
+            <div>
+                <div class="tourBreadCrumb">
+                    <h1><?=strtoupper($keywordsLocationsName)?></h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tourDetails">
+        <!-- Page SubMenu -->
+        <div class="add-bottom destinationSubMenu navbar-<?=$numArray[$subtract]?>-content" id="destinationSubMenu">
+            <div class="contentWrapper">
+                <div class="navBar" id="myTopnav">
+                <a href="javascript:;" onclick="smoothScroll('About')" class="active" title="Overview">Overview</a>
+                <?php if(count($keywordTours) > 0) {?><a href="javascript:;" onclick="smoothScroll('PopularTrips')" title="Popular Trips">Popular Trips</a><? } ?>
+                <?php if(count($similarKeywordsLocations) > 0){ ?><a href="javascript:;" onclick="smoothScroll('SimilarTours')" title="Similar Tours">Similar Tours</a><? } ?>
+                <a href="javascript:;" onclick="smoothScroll('CustomQuote')" title="Custom Trip">Custom Trip</a>
+                <a href="javascript:void(0);" class="icon" onclick="clickMenu()">
+                    <i class="fa fa-bars"></i>
+                </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="backgroundBabyBlue notmargin addPadding secondaryTourDetails">
+        <a id="About" class="anchor"></a>
+        <div class="contentWrapper extraSectionPaddingBoth">
+            <div class="<?php if($showmap) { ?>floatleft halfwidth<?php } ?> txtNavyBlue contentTxtSize">
+                <div class="larger rcbold txtNavyBlue allcaps">ABOUT <?=$keywordsLocationsName?></div>
+                <br />
+                <?=nl2br($keywordsLocationsShortDescription)?>
+            </div>
+			<?php if($showmap) { ?>
+			<div class="floatleft halfwidth">
+                <?php if(file_exists(IMAGE_PATH.'keywordslocations/map/'.$keywordID.'.jpg') && ($KeywordsLocationsGoogleMapCheck=='N' || empty($KeywordsLocationsGoogleMapCheck))){ ?>
+                    <div id="mapDisplay">
+                        <a href="<?=IMAGE_URL.'keywordslocations/map/'.$keywordID.'.jpg'?>" title="<?=$keywordsLocationsName?> Map" data-sub-html="<?=$keywordsLocationsName?> Map" class="imageZooming">
+                            <div style="background:url(<?=IMAGE_URL.'keywordslocations/map/'.$keywordID?>.jpg) center center no-repeat; background-size:contain;" class="floatright" ></div>
+                        </a>
+                    </div>
+                <?php }else{ ?>
+					<?php if(!empty($KeywordsLocationsGoogleMap) && ($KeywordsLocationsGoogleMapCheck=='Y')) { ?>
+						<iframe class="iframeMap floatright" src="https://www.google.com/maps/embed/v1/place?key=AIzaSyDwt95eWMdFZmDaMJIokPoc5-4ZDMTeptg&q=<?=$KeywordsLocationsGoogleMap?>" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+					<?php } else { ?>
+						<?php /* <img src="<?=IMAGE_URL?>404_map.jpg" class="floatright" width="100%"/> */ ?>
+					<?php } ?>
+                <?php } ?>
+            </div>
+			<?php } ?>
+			<div class="clearfloat"></div>
+        </div>
+        <? if($displayAwardImage) { ?>
+         <div class="awardImage">
+            <div class="contentWrapper">
+                <img src="<?=$awardImage?>" title="Favorite Tour Operator - Domestic Canada!">
+            </div>
+         </div>
+         <? } ?>
+    </section>
+
+    <!-- Tours -->
+    <?php if ($keywordID != '89') {
+    if(count($keywordTours) > 0) { ?>
+    <section class="notmargin addPadding backgroundLightGray" id="MostPopularTrips">
+        <a id="PopularTrips" class="anchor"></a>
+        <div class="contentWrapper extraSectionPaddingBoth">
+            <p class="lineUnderText center mainHeaderTextSize allcaps rcregular"><span class="rcbold"><?=$keywordID == '92' ? 'TOURS' : 'MOST POPULAR TRIPS'?></span> FOR <?=$keywordsLocationsName?></p>
+            <div class="tourSlider">
+                <?php foreach($keywordTours as $skey=>$svalue){?>
+                    <div class="floatLeft searchResult">
+                        <?php include(INC_PATH.'tourBox.php'); ?>
+                    </div>
+                <?php } ?>
+            </div>
+            <?php if ($keyword['ShowPopularTripsOnly'] == 'N' && $keywordID != '92') { ?>
+            <br />
+            <a href="<?=LINK_SEARCH . '?keywordsLocations=' . $_GET['page']?>" class="button buttonArrow standardButton txtWhite btnBackgroundColor center viewAll">VIEW ALL <?=strtoupper($keywordsLocationsName)?></a>
+            <?php } ?>
+        </div>
+    </section>
+    <?php }
+    } else { ?>
+    <section class="notmargin addPadding backgroundLightGray">
+        <a id="PopularTrips" class="anchor"></a>
+        <div class="contentWrapper extraSectionPaddingBoth">
+            <p class="lineUnderText center mainHeaderTextSize allcaps rcregular">
+                <span class="rcbold">MULTI DAY TOURS</span> FOR <?=$keywordsLocationsName?>
+            </p>
+            <div class="tourSlider">
+                <?php foreach ($multiDayTours as $skey => $svalue) { ?>
+                    <div class="floatLeft searchResult">
+                        <?php include(INC_PATH.'tourBox.php'); ?>
+                    </div>
+                <?php } ?>
+            </div>
+        </div>
+        <div class="contentWrapper extraSectionPaddingBoth">
+            <p class="lineUnderText center mainHeaderTextSize allcaps rcregular">
+                <span class="rcbold">TWO DAY TOURS</span> FOR <?=$keywordsLocationsName?>
+            </p>
+            <div class="tourSlider">
+                <?php foreach ($twoDayTours as $skey => $svalue) { ?>
+                    <div class="floatLeft searchResult">
+                        <?php include(INC_PATH.'tourBox.php'); ?>
+                    </div>
+                <?php } ?>
+            </div>
+        </div>
+        <div class="contentWrapper extraSectionPaddingBoth">
+            <p class="lineUnderText center mainHeaderTextSize allcaps rcregular">
+                <span class="rcbold">ONE DAY TOURS</span> FOR <?=$keywordsLocationsName?>
+            </p>
+            <div class="tourSlider">
+                <?php foreach ($oneDayTours as $skey => $svalue) { ?>
+                    <div class="floatLeft searchResult">
+                        <?php include(INC_PATH.'tourBox.php'); ?>
+                    </div>
+                <?php } ?>
+            </div>
+        </div>
+    </section>
+    <?php } ?>
+    <!-- Other Keywords -->
+    <?php if(count($similarKeywordsLocations) > 0){ ?>
+        <section class="extraMargin">
+            <a id="SimilarTours" class="anchor"></a>
+            <div class="contentWrapper tourstyles">
+                <p class="txtNavyBlue center mainHeaderTextSize rcregular"><span class="sprites similarKeywordsIcon"></span><span class="rcbold">SIMILAR </span>TOURS</p>
+                <br />
+                <div class="tourBoxSlider-no-slider tourBoxSlider">
+                    <?php
+                    $counter = 1;
+                    foreach($similarKeywordsLocations as $skey => $svalue){ ?>
+                        <a class="destinationBox" id="<?php echo "box-" . $counter; ?>" href="<?php echo WEBSITE_URL . strtolower($svalue['KeywordsLocationsFriendlyUrl']); ?>"  title="<?=$svalue['KeywordsLocationsName']?>">
+                        <div style="background:url(<?=KEYWORD_LOCATION_IMAGE_URL.'thumbnail/'.$skey?>.jpg) no-repeat center bottom; background-size:cover;"></div>
+                        <div class="txtNavyBlue"><?=limitText($svalue['KeywordsLocationsName'], 0, 24, NULL, '...')?></div>
+                        <div class="btnBackgroundColor txtWhite rmedium">VIEW ALL TRIPS &nbsp; ></div>
+                        </a>
+                    <?php $counter++; } ?>
+                </div>
+                <div class="btn show-all-btn open-tours-btn"></div>
+                <div class="tourBoxSlider-slider tourBoxSlider">
+                    <?php
+                    $counter = 1;
+                    foreach($similarKeywordsLocations as $skey => $svalue){ ?>
+                        <a class="destinationBox" id="<?php echo "box-" . $counter; ?>" href="<?php echo WEBSITE_URL . strtolower($svalue['KeywordsLocationsFriendlyUrl']); ?>"  title="<?=$svalue['KeywordsLocationsName']?>">
+                        <div style="background:url(<?=KEYWORD_LOCATION_IMAGE_URL.'thumbnail/'.$skey?>.jpg) no-repeat center bottom; background-size:cover;"></div>
+                        <div class="txtNavyBlue"><?=limitText($svalue['KeywordsLocationsName'], 0, 24, NULL, '...')?></div>
+                        <div class="btnBackgroundColor txtWhite rmedium">VIEW ALL TRIPS &nbsp; ></div>
+                        </a>
+                    <?php $counter++; } ?>
+                </div>
+            </div>
+        </section>
+    <?php } ?>
+
+    <!-- Custom Quote -->
+    <section class="backgroundLightGray notmargin addPadding right-before-footer">
+    	<div class="contentWrapper cantfindDatesorTours-wrapper">
+        	<a id="CustomQuote" class="anchor"></a>
+        	<?php include(INC_PATH.'cantfindDatesorTours.php'); ?>
+    	</div>
+    </section> 
+
+<?php } ?>
+</div>
+
+<script>
+//NAV BAR
+window.onscroll = function() {destinationScrollFunctions()};
+
+
+var navBar =	document.getElementById("destinationSubMenu");
+var sticky = $("#destinationSubMenu").offset();
+
+
+function destinationScrollFunctions() {
+	if ($(window).width() < 960) {
+	} else {
+		$("#destinationSubMenu").css({
+            "top":'',
+            "z-index":'',
+            "position":'',
+            "width":''
+        });
+	  if (window.pageYOffset >= (sticky.top-159)) {
+		navBar.classList.add("sticky");
+	  } else {
+		navBar.classList.remove("sticky");
+	  }
+	}
+}
+
+function clickMenu() {
+	var x = document.getElementById("myTopnav");
+	if (x.className === "navBar") {
+    	x.className += " responsive";
+  	} else {
+    	x.className = "navBar";
+  	}	
+}
+
+//Tourbox only shows as slide in mobile
+$('.tourBoxSlider-slider').slick({
+        dots: false,
+        lazyLoad: 'ondemand',
+        infinite: true,
+        speed: 400,
+        useCSS:true,
+        easing: true,
+        slidesToShow: 5,
+        slidesToScroll: 1,
+        responsive: [
+        {
+            breakpoint: 1650,
+            settings: {
+            slidesToShow: 4,
+            slidesToScroll: 1,
+            infinite: true,
+            dots: false
+            }
+        },
+        {
+            breakpoint: 1200,
+            settings: {
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            infinite: true,
+            dots: false
+            }
+        },
+        {
+            breakpoint: 900,
+            settings: {
+            slidesToShow: 2,
+            slidesToScroll: 1,
+            infinite: true,
+            dots: false
+            }
+        },
+        {
+            breakpoint: 550,
+            settings: {
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            infinite: true,
+            dots: false
+            }
+        }
+        ]
+});
+
+let tourSliderHeight = $('.tourBoxSlider-no-slider').height(); //If too many contents, hide the contents apart from the first row
+if($('.tourBoxSlider-no-slider').height() > 430) $('.tourBoxSlider-no-slider').addClass('openTours');
+else  $('.show-all-btn').css('display', 'none');
+
+$('.show-all-btn').on('click', function(){
+    if($(this).hasClass('open-tours-btn')) {
+        $(this).removeClass('open-tours-btn');
+        $(this).addClass('close-tours-btn');
+        $('.tourBoxSlider-no-slider').removeClass('openTours');
+    }else{
+        $(this).addClass('open-tours-btn');
+        $(this).removeClass('close-tours-btn');
+        $('.tourBoxSlider-no-slider').addClass('openTours');
+    }
+});
+
+</script>
